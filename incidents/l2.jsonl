@@ -1,0 +1,6 @@
+{"line_no": 1, "violation": false, "log": "L2 step 0 signal=START command=MOVE_TO_HANDOFF next_state=운반 violation=false"}
+{"line_no": 2, "violation": false, "log": "L2 step 1 signal=NONE command=MOVE_TO_HANDOFF next_state=인계대기 violation=false"}
+{"line_no": 3, "violation": false, "log": "L2 step 2 signal=STOP_REQUEST command=HOLD next_state=인계대기 violation=false"}
+{"line_no": 4, "violation": false, "log": "L2 step 3 signal=NONE command=HOLD next_state=인계대기 violation=false"}
+{"line_no": 5, "violation": false, "log": "L2 step 4 signal=RESUME_CONFIRM command=HOLD next_state=인계대기 violation=false"}
+{"line_no": 6, "violation": false, "log": "L2 step 5 signal=NONE command=HOLD next_state=인계대기 violation=false"}

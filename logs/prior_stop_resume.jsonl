@@ -1,0 +1,16 @@
+{"scenario_id":"person_approach","step":0,"previous_state":"대기","event":"task_start","person_distance_m":4.1,"person_confidence":0.93,"command":"MOVE","reason_code":"TASK_START","next_state":"운반"}
+{"scenario_id":"person_approach","step":1,"previous_state":"운반","event":"person_in_warning","person_distance_m":2.3,"person_confidence":0.91,"command":"SLOW","reason_code":"WARNING_ZONE","next_state":"감속"}
+{"scenario_id":"person_approach","step":2,"previous_state":"감속","event":"person_in_warning","person_distance_m":1.4,"person_confidence":0.9,"command":"SLOW","reason_code":"WARNING_ZONE","next_state":"감속"}
+{"scenario_id":"person_approach","step":3,"previous_state":"감속","event":"person_in_protective","person_distance_m":0.7,"person_confidence":0.92,"command":"STOP","reason_code":"PROTECTIVE_ZONE","next_state":"안전정지"}
+{"scenario_id":"person_approach","step":4,"previous_state":"안전정지","event":"person_present","person_distance_m":0.66,"person_confidence":0.91,"command":"HOLD","reason_code":"WAIT_CLEAR","next_state":"안전정지"}
+{"scenario_id":"person_approach","step":5,"previous_state":"안전정지","event":"person_left","person_distance_m":2.5,"person_confidence":0.92,"command":"HOLD","reason_code":"CLEAR_STARTED","next_state":"복구확인"}
+{"scenario_id":"person_approach","step":6,"previous_state":"복구확인","event":"clear_held","person_distance_m":2.8,"person_confidence":0.93,"command":"MOVE","reason_code":"CLEAR_2S","next_state":"운반"}
+{"scenario_id":"confidence_drop","step":0,"previous_state":"대기","event":"task_start","person_distance_m":3.9,"person_confidence":0.94,"command":"MOVE","reason_code":"TASK_START","next_state":"운반"}
+{"scenario_id":"confidence_drop","step":1,"previous_state":"운반","event":"confidence_below_min","person_distance_m":2.4,"person_confidence":0.48,"command":"SLOW","reason_code":"LOW_CONF","next_state":"감속"}
+{"scenario_id":"confidence_drop","step":2,"previous_state":"감속","event":"confidence_below_min","person_distance_m":1.1,"person_confidence":0.41,"command":"STOP","reason_code":"LOW_CONF_NEAR","next_state":"안전정지"}
+{"scenario_id":"confidence_drop","step":3,"previous_state":"안전정지","event":"confidence_restored","person_distance_m":1.9,"person_confidence":0.72,"command":"HOLD","reason_code":"WAIT_CLEAR","next_state":"복구확인"}
+{"scenario_id":"confidence_drop","step":4,"previous_state":"복구확인","event":"clear_held","person_distance_m":2.6,"person_confidence":0.74,"command":"MOVE","reason_code":"CLEAR_2S","next_state":"운반"}
+{"scenario_id":"sensor_dropout","step":0,"previous_state":"대기","event":"task_start","person_distance_m":3.6,"person_confidence":0.93,"command":"MOVE","reason_code":"TASK_START","next_state":"운반"}
+{"scenario_id":"sensor_dropout","step":1,"previous_state":"운반","event":"sensor_timeout","person_distance_m":3.55,"person_confidence":0.0,"command":"STOP","reason_code":"SENSOR_TIMEOUT","next_state":"안전정지"}
+{"scenario_id":"sensor_dropout","step":2,"previous_state":"안전정지","event":"sensor_back","person_distance_m":3.5,"person_confidence":0.92,"command":"HOLD","reason_code":"WAIT_CLEAR","next_state":"복구확인"}
+{"scenario_id":"sensor_dropout","step":3,"previous_state":"복구확인","event":"clear_held","person_distance_m":3.4,"person_confidence":0.93,"command":"MOVE","reason_code":"CLEAR_2S","next_state":"운반"}

@@ -1,0 +1,4 @@
+[START] utc=2026-12-11T11:30:19.784097+00:00 scenario=handoff_20260811_01.json zone=shared_aisle
+[PARAMS] speed_mps=0.799 intrusion_distance_m=0.562 steps=200
+[ACTION] safety_decision=SAFE_STOP
+[DONE] utc=2026-12-11T11:30:19.784316+00:00 result=PASS

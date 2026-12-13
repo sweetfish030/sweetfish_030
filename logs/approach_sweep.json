@@ -1,0 +1,86 @@
+{
+  "generated_at_utc": "2026-12-11T15:14:05.650748+00:00",
+  "total_cases": 16,
+  "results": [
+    {
+      "approach_speed_mps": 0.2,
+      "intrusion_distance_m": 0.3,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.2,
+      "intrusion_distance_m": 0.5,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.2,
+      "intrusion_distance_m": 0.7,
+      "safety_decision": "PROCEED"
+    },
+    {
+      "approach_speed_mps": 0.2,
+      "intrusion_distance_m": 1.0,
+      "safety_decision": "PROCEED"
+    },
+    {
+      "approach_speed_mps": 0.4,
+      "intrusion_distance_m": 0.3,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.4,
+      "intrusion_distance_m": 0.5,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.4,
+      "intrusion_distance_m": 0.7,
+      "safety_decision": "PROCEED"
+    },
+    {
+      "approach_speed_mps": 0.4,
+      "intrusion_distance_m": 1.0,
+      "safety_decision": "PROCEED"
+    },
+    {
+      "approach_speed_mps": 0.6,
+      "intrusion_distance_m": 0.3,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.6,
+      "intrusion_distance_m": 0.5,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.6,
+      "intrusion_distance_m": 0.7,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.6,
+      "intrusion_distance_m": 1.0,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.8,
+      "intrusion_distance_m": 0.3,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.8,
+      "intrusion_distance_m": 0.5,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.8,
+      "intrusion_distance_m": 0.7,
+      "safety_decision": "SAFE_STOP"
+    },
+    {
+      "approach_speed_mps": 0.8,
+      "intrusion_distance_m": 1.0,
+      "safety_decision": "SAFE_STOP"
+    }
+  ]
+}

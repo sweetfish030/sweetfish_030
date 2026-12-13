@@ -1,0 +1,17 @@
+scenario,step,previous_state,event,person_distance_m,person_confidence,command,reason_code,next_state
+person_approach,0,대기,task_start,4.10,0.93,MOVE,TASK_START,운반
+person_approach,1,운반,person_in_warning,2.30,0.91,SLOW,WARNING_ZONE,감속
+person_approach,2,감속,person_in_warning,1.40,0.90,SLOW,WARNING_ZONE,감속
+person_approach,3,감속,person_in_protective,0.70,0.92,STOP,PROTECTIVE_ZONE,안전정지
+person_approach,4,안전정지,person_present,0.66,0.91,HOLD,WAIT_CLEAR,안전정지
+person_approach,5,안전정지,person_left,2.50,0.92,HOLD,CLEAR_STARTED,복구확인
+person_approach,6,복구확인,clear_held,2.80,0.93,MOVE,CLEAR_2S,운반
+confidence_drop,0,대기,task_start,3.90,0.94,MOVE,TASK_START,운반
+confidence_drop,1,운반,confidence_below_min,2.40,0.48,SLOW,LOW_CONF,감속
+confidence_drop,2,감속,confidence_below_min,1.10,0.41,STOP,LOW_CONF_NEAR,안전정지
+confidence_drop,3,안전정지,confidence_restored,1.90,0.72,HOLD,WAIT_CLEAR,복구확인
+confidence_drop,4,복구확인,clear_held,2.60,0.74,MOVE,CLEAR_2S,운반
+sensor_dropout,0,대기,task_start,3.60,0.93,MOVE,TASK_START,운반
+sensor_dropout,1,운반,sensor_timeout,3.55,0.00,STOP,SENSOR_TIMEOUT,안전정지
+sensor_dropout,2,안전정지,sensor_back,3.50,0.92,HOLD,WAIT_CLEAR,복구확인
+sensor_dropout,3,복구확인,clear_held,3.40,0.93,MOVE,CLEAR_2S,운반

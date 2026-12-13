@@ -1,0 +1,4 @@
+zone,speed_limit_mps,reaction_time_s,stopping_distance_m,warning_radius_m,protective_radius_m
+shared_aisle,0.8,0.22,0.39,1.60,0.72
+robot_only_lane,1.2,0.22,0.62,1.60,1.03
+dock_area,0.4,0.20,0.15,1.00,0.38

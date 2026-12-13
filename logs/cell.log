@@ -1,0 +1,10 @@
+[START] utc=2026-12-12T03:11:36.692135+00:00 steps=200 headless=True
+[MODEL] ur5e=assets/menagerie/universal_robots_ur5e/ur5e.xml nq=7 nv=7
+[ENTITIES] person_id=9 robot_id=1 workpiece_id=8 handoff_site_id=0
+[STEP] step=1/200 t=0.0020s person_dist=1.7921m arm_qpos=[-0.0000, 0.0001, -0.0000, -0.0000, 0.0000, -0.0000]
+[STEP] step=50/200 t=0.1000s person_dist=1.5500m arm_qpos=[-0.0000, 0.0099, 0.0027, -0.0000, 0.0000, -0.0000]
+[STEP] step=100/200 t=0.2000s person_dist=1.8000m arm_qpos=[-0.0000, 0.0166, 0.0046, -0.0000, 0.0000, -0.0000]
+[STEP] step=150/200 t=0.3000s person_dist=2.0500m arm_qpos=[0.0000, 0.0205, 0.0057, -0.0000, 0.0000, 0.0000]
+[STEP] step=200/200 t=0.4000s person_dist=1.8000m arm_qpos=[0.0000, 0.0228, 0.0063, -0.0001, 0.0000, 0.0000]
+[DONE] utc=2026-12-12T03:11:36.693762+00:00 total_steps=200
+cell ok: person=1 robot=1 workpiece=1 handoff_zone=1

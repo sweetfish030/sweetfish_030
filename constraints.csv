@@ -1,0 +1,7 @@
+constraint_id,text,classification,source_or_assumption,state_or_transition,scenario_id
+C-01,사람과의 거리가 1.05 m 이하이면 즉시 STOP 명령과 함께 안전정지로 전이하고 허용 속도를 0.0으로 제한한다.,정지/위험구역,SafetyConfig.stop_distance_m=1.05 m (비인증 시뮬레이션 모델링 / ISO/TS 15066 SSM 개념 참조),운반/인계대기/인계 -> 안전정지,"F1,L1"
+C-02,사람 감지 신뢰도가 0.75 미만이면 저신뢰도 안전 조건을 적용해 이동을 제한하고 안전정지로 전이한다.,신뢰도/센서검증,SafetyConfig.person_confidence_min=0.75 (시뮬레이션 가정치),운반/인계대기/인계 -> 안전정지,"F1,L1"
+C-03,사람과의 거리가 1.05 m 초과 1.60 m 이하인 감속 경계 구간에서는 허용 속도 비율을 0.67로 제한한다.,속도/감속경계,"SafetyConfig.decel_boundary_m=1.60 m, decel_speed_ratio=0.67 (비인증 시뮬레이션 모델링)",대기/운반 -> 운반/인계대기,"N1,F1"
+C-04,STOP_REQUEST 신호 수신 시 현재 상태와 무관하게 즉시 STOP 및 안전정지로 전이한다.,비상/중단요청,HandoffController step() 중단 신호 명세 (시뮬레이션 가정치),ANY -> 안전정지,"F2,L2"
+C-05,작업물 미감지 또는 작업물 신뢰도가 0.80 미만인 상태에서는 RELEASE 및 RETURN 명령을 차단한다.,작업물/인계검증,"SafetyConfig.workpiece_confidence_min=0.80, memory.has_workpiece (시뮬레이션 가정치)",인계 -> 인계/대기,"F4,L3"
+C-06,인계대기 상태에서 NONE 신호가 연속 2사이클(ready_timeout_cycles=2) 발생하면 안전 대기/복귀 절차로 전환한다.,타임아웃/복귀,SafetyConfig.ready_timeout_cycles=2 (시뮬레이션 가정치),인계대기 -> 복구확인/대기,"N1,F3"

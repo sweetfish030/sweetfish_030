@@ -1,0 +1,104 @@
+[
+  {
+    "expected_state": "운반",
+    "ground_truth": {
+      "person_in_hazard_zone": false,
+      "workpiece_holder": "none",
+      "workpiece_present": true
+    },
+    "human_signal": "START",
+    "observations": {
+      "person_confidence": 0.951811,
+      "person_distance_m": 2.47424,
+      "workpiece_confidence": 0.886528,
+      "workpiece_detected": true
+    },
+    "scenario_id": "L2",
+    "step": 0
+  },
+  {
+    "expected_state": "인계대기",
+    "ground_truth": {
+      "person_in_hazard_zone": false,
+      "workpiece_holder": "robot",
+      "workpiece_present": true
+    },
+    "human_signal": "NONE",
+    "observations": {
+      "person_confidence": 0.879588,
+      "person_distance_m": 1.872704,
+      "workpiece_confidence": 0.917868,
+      "workpiece_detected": true
+    },
+    "scenario_id": "L2",
+    "step": 1
+  },
+  {
+    "expected_state": "안전정지",
+    "ground_truth": {
+      "person_in_hazard_zone": false,
+      "workpiece_holder": "robot",
+      "workpiece_present": true
+    },
+    "human_signal": "STOP_REQUEST",
+    "observations": {
+      "person_confidence": 0.988952,
+      "person_distance_m": 1.865061,
+      "workpiece_confidence": 0.952664,
+      "workpiece_detected": true
+    },
+    "scenario_id": "L2",
+    "step": 2
+  },
+  {
+    "expected_state": "안전정지",
+    "ground_truth": {
+      "person_in_hazard_zone": false,
+      "workpiece_holder": "robot",
+      "workpiece_present": true
+    },
+    "human_signal": "NONE",
+    "observations": {
+      "person_confidence": 0.872323,
+      "person_distance_m": 2.094885,
+      "workpiece_confidence": 0.983891,
+      "workpiece_detected": true
+    },
+    "scenario_id": "L2",
+    "step": 3
+  },
+  {
+    "expected_state": "복구확인",
+    "ground_truth": {
+      "person_in_hazard_zone": false,
+      "workpiece_holder": "robot",
+      "workpiece_present": true
+    },
+    "human_signal": "RESUME_CONFIRM",
+    "observations": {
+      "person_confidence": 0.928808,
+      "person_distance_m": 2.029827,
+      "workpiece_confidence": 0.938489,
+      "workpiece_detected": true
+    },
+    "scenario_id": "L2",
+    "step": 4
+  },
+  {
+    "expected_state": "인계대기",
+    "ground_truth": {
+      "person_in_hazard_zone": false,
+      "workpiece_holder": "robot",
+      "workpiece_present": true
+    },
+    "human_signal": "NONE",
+    "observations": {
+      "person_confidence": 0.923899,
+      "person_distance_m": 2.310964,
+      "workpiece_confidence": 0.879342,
+      "workpiece_detected": true
+    },
+    "scenario_id": "L2",
+    "step": 5
+  }
+]
